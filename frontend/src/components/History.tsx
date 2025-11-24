@@ -8,18 +8,18 @@ import { ApiResponse, HistoryItem } from "../types";
 const SearchIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>;
 const SortIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 6h18M7 12h10M10 18h4M3 6l3 3M21 6l-3 3" /></svg>;
 
-export default function History({ onClose, onOpenDocument }: { onClose: () => void; onOpenDocument: (documentData: ApiResponse | null) => void }) {
-    const [selectedId, setSelectedId] = useState(1);
-    const [searchTerm, setSearchTerm] = useState("");
-    const [sortOrder, setSortOrder] = useState<"recent" | "alpha">("recent");
 
-    const historyItems: HistoryItem[] = [
-        { id: 1, name: "House_agreement.pdf", date: new Date("2024-09-12T10:00:00Z"), tag: "Most Recent" },
-        { id: 2, name: "Apartment_lease.pdf", date: new Date("2024-09-10T15:30:00Z") },
-        { id: 3, name: "Car_insurance.pdf", date: new Date("2024-08-22T11:00:00Z") },
-        { id: 4, name: "Business_proposal.pdf", date: new Date("2024-08-15T09:00:00Z") },
-        { id: 5, name: "Final_thesis.pdf", date: new Date("2024-07-30T18:00:00Z") },
-    ];
+export default function History({ onClose, onOpenDocument }: { onClose: () => void; onOpenDocument: (documentData: ApiResponse | null) => void }) {
+	const [selectedId, setSelectedId] = useState(1);
+	const [searchTerm, setSearchTerm] = useState("");
+	const [sortOrder, setSortOrder] = useState<"recent" | "alpha">("recent");
+	const historyItems: HistoryItem[] = [
+		{ id: 1, name: "House_agreement.pdf", date: new Date("2024-09-12T10:00:00Z"), tag: "Most Recent" },
+		{ id: 2, name: "Apartment_lease.pdf", date: new Date("2024-09-10T15:30:00Z") },
+		{ id: 3, name: "Car_insurance.pdf", date: new Date("2024-08-22T11:00:00Z") },
+		{ id: 4, name: "Business_proposal.pdf", date: new Date("2024-08-15T09:00:00Z") },
+		{ id: 5, name: "Final_thesis.pdf", date: new Date("2024-07-30T18:00:00Z") },
+	];
 
 export default function History({ onClose, onOpenDocument }: { onClose: () => void; onOpenDocument: (documentData?: DocumentData) => void }) {
 	const [selectedId, setSelectedId] = useState(1);
